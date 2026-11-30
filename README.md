@@ -1,6 +1,21 @@
-# 🏋️‍♂️ GymAPI — Modern Gym Management REST API
+# 🏋️‍♂️ GymFlow API — Modern Gym Management REST API
 
 A production-ready, highly secure RESTful API for gym and fitness center management built with **TypeScript**, **Node.js/Express**, and **MongoDB Atlas**.
+
+🌐 **Live Production API:** [https://gymflow-api-nwxk.onrender.com/health](https://gymflow-api-nwxk.onrender.com/health)  
+📦 **Postman Collection:** [`/docs/gymflow-api.postman_collection.json`](./docs/gymflow-api.postman_collection.json)
+
+---
+
+## 🔑 Demo Credentials for Testing
+
+Use these pre-configured credentials to test authenticated routes immediately:
+
+| Role | Email | Password | Access Level |
+|---|---|---|---|
+| **Admin** | `admin@gymflow.dev` | `AdminPassword@123` | Full access (classes, members, bookings) |
+| **Trainer** | `trainer@gymflow.dev` | `TrainerPassword@123` | Classes & attendance management |
+| **Member** | `member@gymflow.dev` | `MemberPassword@123` | Class booking & profile access |
 
 ---
 
