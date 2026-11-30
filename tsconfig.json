@@ -9,8 +9,8 @@
     // See also https://aka.ms/tsconfig/module
     "module": "node16",
     "target": "es2025",
-    "types": [],
-    "lib": ["es2025"],
+    "types": ["node"],
+    "lib": ["es2025","dom"],
     "moduleResolution":"node16",
     // For nodejs:
     // "lib": ["esnext"],
